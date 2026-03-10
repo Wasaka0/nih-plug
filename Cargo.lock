@@ -695,7 +695,7 @@ dependencies = [
 [[package]]
 name = "baseview"
 version = "0.1.0"
-source = "git+https://github.com/RustAudio/baseview.git?rev=2c1b1a7b0fef1a29a5150a6a8f6fef6a0cbab8c4#2c1b1a7b0fef1a29a5150a6a8f6fef6a0cbab8c4"
+source = "git+https://github.com/RustAudio/baseview.git?rev=237d323c729f3aa99476ba3efa50129c5e86cad3#237d323c729f3aa99476ba3efa50129c5e86cad3"
 dependencies = [
  "cocoa",
  "core-foundation 0.9.4",
@@ -706,8 +706,7 @@ dependencies = [
  "uuid",
  "winapi",
  "x11",
- "xcb 0.9.0",
- "xcb-util",
+ "x11rb 0.13.1",
 ]
 
 [[package]]
@@ -3635,7 +3634,7 @@ dependencies = [
 name = "nih_plug_vizia"
 version = "0.0.0"
 dependencies = [
- "baseview 0.1.0 (git+https://github.com/RustAudio/baseview.git?rev=2c1b1a7b0fef1a29a5150a6a8f6fef6a0cbab8c4)",
+ "baseview 0.1.0 (git+https://github.com/RustAudio/baseview.git?rev=237d323c729f3aa99476ba3efa50129c5e86cad3)",
  "crossbeam",
  "nih_plug",
  "nih_plug_assets",
@@ -5046,7 +5045,7 @@ dependencies = [
 [[package]]
 name = "selectors"
 version = "0.23.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "bitflags 1.3.2",
  "cssparser",
@@ -5901,7 +5900,7 @@ checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 [[package]]
 name = "vizia"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "vizia_baseview",
  "vizia_core",
@@ -5911,9 +5910,9 @@ dependencies = [
 [[package]]
 name = "vizia_baseview"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
- "baseview 0.1.0 (git+https://github.com/RustAudio/baseview.git?rev=2c1b1a7b0fef1a29a5150a6a8f6fef6a0cbab8c4)",
+ "baseview 0.1.0 (git+https://github.com/RustAudio/baseview.git?rev=237d323c729f3aa99476ba3efa50129c5e86cad3)",
  "femtovg",
  "lazy_static",
  "raw-window-handle 0.5.2",
@@ -5925,7 +5924,7 @@ dependencies = [
 [[package]]
 name = "vizia_core"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "accesskit",
  "bitflags 2.9.0",
@@ -5956,7 +5955,7 @@ dependencies = [
 [[package]]
 name = "vizia_derive"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -5966,12 +5965,12 @@ dependencies = [
 [[package]]
 name = "vizia_id"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 
 [[package]]
 name = "vizia_input"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "bitflags 1.3.2",
  "keyboard-types",
@@ -5981,7 +5980,7 @@ dependencies = [
 [[package]]
 name = "vizia_storage"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "morphorm",
  "vizia_id",
@@ -5990,7 +5989,7 @@ dependencies = [
 [[package]]
 name = "vizia_style"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "bitflags 2.9.0",
  "cssparser",
@@ -6003,7 +6002,7 @@ dependencies = [
 [[package]]
 name = "vizia_window"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "accesskit",
  "morphorm",
@@ -6014,7 +6013,7 @@ dependencies = [
 [[package]]
 name = "vizia_winit"
 version = "0.1.0"
-source = "git+https://github.com/robbert-vdh/vizia.git?tag=patched-2024-05-06#e3fab5530cda9cb90f679508d9f058bd62189d36"
+source = "git+https://github.com/Wasaka0/vizia.git?branch=patched#5605d8425727647899fdeeceec5e9306dbf60ebd"
 dependencies = [
  "accesskit",
  "accesskit_winit",
